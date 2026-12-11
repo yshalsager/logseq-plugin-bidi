@@ -5,7 +5,7 @@
   "description": "Bidirectional text and RTL block layout support for modern Logseq builds",
   "main": "dist/index.html",
   "type": "module",
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.28.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/yshalsager/logseq-plugin-bidi.git"
@@ -39,7 +39,7 @@
     "@types/node": "26.6.11",
     "esbuild": "0.28.2",
     "typescript": "7.0.2",
-    "vite": "8.4.1",
+    "vite": "8.4.2",
     "vite-plugin-domain": "2.0.6"
   },
   "logseq": {
